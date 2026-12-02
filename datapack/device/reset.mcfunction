@@ -1,0 +1,16 @@
+scoreboard players set #time vm 0
+scoreboard players set #timeh vm 0
+scoreboard players set #msip vm 0
+scoreboard players set #ier vm 0
+scoreboard players set #fcr vm 0
+scoreboard players set #lcr vm 0
+scoreboard players set #mcr vm 0
+scoreboard players set #scr vm 0
+scoreboard players set #dll vm 0
+scoreboard players set #dlm vm 0
+scoreboard players set #dlab vm 0
+scoreboard players set #cmp vm -1
+scoreboard players set #cmph vm -1
+scoreboard players set #timebias vm -2147483648
+scoreboard players set #cmphbias vm 2147483647
+scoreboard players set #cmpbias vm 2147483647

@@ -1,0 +1,17 @@
+/.venv/
+/.uv-cache/
+/.uv-python/
+
+__pycache__/
+*.py[cod]
+
+/build/
+/dist/
+/run/
+
+/server/*
+!/server/server.properties.example
+
+
+AGENTS.md
+TODO.md
