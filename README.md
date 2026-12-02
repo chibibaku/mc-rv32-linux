@@ -93,7 +93,7 @@ Minecraft Java Edition 26.3 ( バニラ, サーバー ) 上で、データパッ
 | [Buildroot](https://buildroot.org/)、[BusyBox](https://busybox.net/)、[uClibc-ng](https://uclibc-ng.org/) | ゲストのユーザーランドとビルド |
 | [mini-rv32ima-images](https://github.com/cnlohr/mini-rv32ima-images) | 初期検証に使用した参照イメージ |
 
-# ライセンス
+## ライセンス
 
 [MIT](/LICENSE)
 
